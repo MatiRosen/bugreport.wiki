@@ -4,5 +4,6 @@ Here you can find all information separated in categories, so it's easily for yo
 
 * [First steps](https://github.com/MatiRosen/bugreport/wiki/First-steps)
 * [Configuration](https://github.com/MatiRosen/bugreport/wiki/Configuration)
+* [Commands and Permissions](https://github.com/MatiRosen/bugreport/wiki/Commands-and-Permissions)
 
 
