@@ -12,3 +12,9 @@ Here you can configurate your storage settings. You can use MySQL, h2 or FlatFil
     port: 7777
     database: bugreport
 
+=== General configuration
+If you want to use a permission for creating new reports, you can set it here. Otherwise, you can leave as ''.
+  use-permission: 'bugreport.report'
+
+Select the language yml you want to use. By default, you can use 'en'(english) or 'es'(spanish). You can modify them as you want or create a new file using the name language-(your language).yml and setting this language here. For example, if you want to add a russian language file, you can create a new YAML file named language-ru.yml and set 'ru' here. Remember to keep the keys of the language file, only edit the message.
+  language: en
