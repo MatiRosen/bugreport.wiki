@@ -5,10 +5,10 @@ Everything in this plugin is configurable editing the config.yml file. Here you 
 
 ## Storage
 
-`storage:`
-  `type: h2`
-  `username: root`
-  `password: 123`
-  `ip: localhost`
-  `port: 7777`
-  `database: bugreport`
+storage:
+  __type: h2__
+  __username: root__
+  __password: 123__
+  __ip: localhost__
+  __port: 7777__
+  __database: bugreport__
