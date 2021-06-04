@@ -5,9 +5,7 @@ In this Wiki you will learn how to use the plugin, and how to configurate and tr
 All you need to do is place your BugReport.jar into your plugins folders.
 
 ### Configuration
-`# Storage Section
-# Here you can specify where to save the surveys results
-# There are three options: MYSQL, h2 or flatFile (YAML)
+`
 storage:
   type: h2
   username: root
@@ -16,26 +14,17 @@ storage:
   port: 7777
   database: bugreport
 
-# Set the permission players need to use the report command. Leave as '' for no permission.
 use-permission: 'bugreport.report'
 
-# Set language of plugin. If you create a new YML, it should be called "language-(your language).yml". For example, "language-ru.yml". Then write "ru" here.
 language: en
 
-# Time (inactive seconds) to wait before abandoning the player report conversation.
 time-out: 360
 
-# Word to cancel a bug report.
 cancel-word: "cancel"
-
-# Word to finish a bug report.
 done-word: "done"
-
-# Words to confirm bug report
 yes-word: "yes"
 no-word: "no"
 
-# Add all the labels that reports can use.
 labels:
   - lag
   - redstone
