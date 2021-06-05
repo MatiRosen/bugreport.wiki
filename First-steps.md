@@ -1,6 +1,6 @@
 # Download
 
-First of all you have to download the plugin. You can find it in spigot using this link, or cloning this project.
+First of all you have to download the plugin. You can find it in spigot using this [link](https://www.spigotmc.org/resources/bugreport.93057/), or cloning this project.
 
 # Installation
 
